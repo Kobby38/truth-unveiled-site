@@ -2913,7 +2913,7 @@
             <span class="event-countdown-number" id="event-countdown-number">0</span>
             <span class="event-countdown-caption" id="event-countdown-caption">days to go</span>
           </div>
-          <span class="event-countdown-date" data-i18n="events.cdDate">Saturday, October 31, 2026 · 9 AM – 3 PM GMT</span>
+          <span class="event-countdown-date" data-i18n="events.cdDate">Saturday, February 6, 2027</span>
         </div>
         <!-- Cartoon man sitting on a bench, tired: taps his foot, yawns, then checks his watch (can't wait for day 0) -->
         <div class="event-countdown-stage" aria-hidden="true">
@@ -3001,7 +3001,7 @@
         </div>
       </div>
 
-      <!-- RSVP count dashboard for the Oct 31 conference — live count is read from the same
+      <!-- RSVP count dashboard for the Feb 6, 2027 conference — live count is read from the same
            Apps Script Web App the booking slots use (see APPS_SCRIPT_URL below), just under a
            different query type. Until that count loads, shows 0 rather than nothing. Three
            gauges — adults, children, and total — each fills toward its own soft, invisible
@@ -3012,7 +3012,7 @@
              open/closed switch. EDITABLE: change that constant if the close date moves. -->
         <div class="rsvp-status" id="rsvp-status">
           <span class="rsvp-status-badge" id="rsvp-status-badge" data-i18n="events.regOpen">Registration Open</span>
-          <span class="rsvp-status-note" id="rsvp-status-note" data-i18n="events.regClosesNote">Closes Sunday, October 25</span>
+          <span class="rsvp-status-note" id="rsvp-status-note" data-i18n="events.regClosesNote">Closes Sunday, January 31</span>
         </div>
         <div class="rsvp-gauge-wrap">
           <svg class="rsvp-gauge-svg" viewBox="0 0 200 110" aria-hidden="true">
@@ -3060,16 +3060,12 @@
       </div>
 
       <!-- TEMPLATE ROW: duplicate this .gathering-row block for each new event.
-           EDITABLE: exact date, description, and venue below are placeholders. -->
+           The row with the RSVP button is the event registration is currently open for. -->
       <div class="gathering-row">
-        <div class="gathering-date">Oct 31, 2026</div>
+        <div class="gathering-date">Feb 6, 2027</div>
         <div class="gathering-body">
           <h3 data-i18n="events.confTitle">In-Person Prophetic Conference</h3>
-          <p data-i18n="events.confDescOct31">A one-day in-person gathering of prophetic ministry, worship, and impartation. Venue: Camp Elim Africa, North Legon.</p>
-          <a class="gathering-directions" href="https://maps.app.goo.gl/ufwWJP9BqyMoTfS97?g_st=ac" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            <span data-i18n="events.getDirections">Get Directions</span>
-          </a>
+          <p data-i18n="events.confDesc">A one-day in-person gathering of prophetic ministry, worship, and impartation. Venue to be announced.</p>
         </div>
         <div class="gathering-actions">
           <span class="tag tag-inperson" data-i18n="events.tagInPerson">In-Person</span>
@@ -3081,17 +3077,7 @@
       <!-- END TEMPLATE ROW -->
 
       <!-- Future events — RSVP intentionally not open yet; registration is only open for the
-           Oct 2026 conference for now. Add an RSVP button/modal for these closer to each date. -->
-      <div class="gathering-row">
-        <div class="gathering-date">Feb 6, 2027</div>
-        <div class="gathering-body">
-          <h3 data-i18n="events.confTitleGeneric">In-Person Conference</h3>
-          <p data-i18n="events.confDesc">A one-day in-person gathering of prophetic ministry, worship, and impartation. Venue to be announced.</p>
-        </div>
-        <div class="gathering-actions">
-          <span class="tag tag-inperson" data-i18n="events.tagInPerson">In-Person</span>
-        </div>
-      </div>
+           Feb 2027 conference for now. Add an RSVP button/modal for these closer to each date. -->
 
       <div class="gathering-row">
         <div class="gathering-date">May 29, 2027</div>
@@ -3337,7 +3323,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
 
           <ul class="info-list">
             <li><span class="label" data-i18n="nav.prayerRoom">Prayer Room</span><span data-i18n="connect.prSchedule">Saturdays, 6–9 AM GMT</span></li>
-            <li><span class="label" data-i18n="nav.events">Events</span><span data-i18n="connect.eventLabel">In-Person Prophetic Conference, Oct 2026</span></li>
+            <li><span class="label" data-i18n="nav.events">Events</span><span data-i18n="connect.eventLabel">In-Person Prophetic Conference, Feb 2027</span></li>
           </ul>
         </div>
 
@@ -3459,7 +3445,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
 
     <form class="modal-form" id="rsvp-modal-form">
       <h3 id="rsvp-modal-title" data-i18n="rsvp.title">RSVP: In-Person Prophetic Conference</h3>
-      <p data-i18n="rsvp.text">Let us know you're coming. The conference will be held at Camp Elim Africa, North Legon.</p>
+      <p data-i18n="rsvp.text">Let us know you're coming. Venue to be announced.</p>
       <a class="gathering-directions" href="https://maps.app.goo.gl/ufwWJP9BqyMoTfS97?g_st=ac" target="_blank" rel="noopener" style="margin-bottom:1.4em;">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
         <span data-i18n="events.getDirections">Get Directions</span>
@@ -3775,7 +3761,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'pdf.downloadCountPlural': '{count} downloads',
       'events.eyebrow': 'Save the Date',
       'events.cdLabel': 'In-Person Prophetic Conference',
-      'events.cdDate': 'Saturday, October 31, 2026 · 9 AM – 3 PM GMT',
+      'events.cdDate': 'Saturday, February 6, 2027',
       'events.cdDays': 'days to go',
       'events.cdDay': 'day to go',
       'events.cdToday': 'Today is the day!',
@@ -3791,8 +3777,8 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'events.totalLabel': 'total attending',
       'events.regOpen': 'Registration Open',
       'events.regClosed': 'Registration Closed',
-      'events.regClosesNote': 'Closes Sunday, October 25',
-      'events.regClosedNote': 'Closed as of October 25, 2026',
+      'events.regClosesNote': 'Closes Sunday, January 31',
+      'events.regClosedNote': 'Closed as of January 31, 2027',
       'events.tickerWillAttend': '{name} will be attending',
       'events.tagInPerson': 'In-Person',
       'events.rsvpBtn': 'RSVP',
@@ -3861,7 +3847,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'connect.cardTitle': 'Connect With Us',
       'connect.cardText': 'Have a question, a prayer request, or want to get involved? Reach out any time.',
       'connect.prSchedule': 'Saturdays, 6–9 AM GMT',
-      'connect.eventLabel': 'In-Person Prophetic Conference, Oct 2026',
+      'connect.eventLabel': 'In-Person Prophetic Conference, Feb 2027',
       'footer.explore': 'Explore',
       'footer.gather': 'Gather',
       'footer.rights': 'Truth Unveiled Ministries. All rights reserved.',
@@ -3881,7 +3867,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'wa.noteGeneral': 'Stay connected with the ministry:',
       'pmodal.successMsg': 'Thanks, {first} {last}! We\'re glad you\'re joining us.',
       'rsvp.title': 'RSVP: In-Person Prophetic Conference',
-      'rsvp.text': 'Let us know you\'re coming. The conference will be held at Camp Elim Africa, North Legon.',
+      'rsvp.text': 'Let us know you\'re coming. Venue to be announced.',
       'rsvp.surname': 'Surname',
       'rsvp.phone': 'Phone number (WhatsApp)',
       'rsvp.childrenLegend': 'Will you be coming with children?',
@@ -4025,7 +4011,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'pdf.downloadCountPlural': '{count} téléchargements',
       'events.eyebrow': 'Réservez la Date',
       'events.cdLabel': 'Conférence Prophétique en Présentiel',
-      'events.cdDate': 'Samedi 31 octobre 2026 · 9 h – 15 h GMT',
+      'events.cdDate': 'Samedi 6 février 2027',
       'events.cdDays': 'jours restants',
       'events.cdDay': 'jour restant',
       'events.cdToday': "C'est aujourd'hui !",
@@ -4041,8 +4027,8 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'events.totalLabel': 'total des participants',
       'events.regOpen': 'Inscriptions Ouvertes',
       'events.regClosed': 'Inscriptions Fermées',
-      'events.regClosesNote': 'Clôture le dimanche 25 octobre',
-      'events.regClosedNote': 'Clôturées depuis le 25 octobre 2026',
+      'events.regClosesNote': 'Clôture le dimanche 31 janvier',
+      'events.regClosedNote': 'Clôturées depuis le 31 janvier 2027',
       'events.tickerWillAttend': '{name} sera présent(e)',
       'events.tagInPerson': 'En Présentiel',
       'events.rsvpBtn': 'Confirmer sa Présence',
@@ -4111,7 +4097,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'connect.cardTitle': 'Contactez-nous',
       'connect.cardText': 'Une question, une demande de prière, ou envie de vous impliquer ? Contactez-nous à tout moment.',
       'connect.prSchedule': 'Samedis, 6h–9h GMT',
-      'connect.eventLabel': 'Conférence Prophétique en Présentiel, Oct 2026',
+      'connect.eventLabel': 'Conférence Prophétique en Présentiel, Févr. 2027',
       'footer.explore': 'Explorer',
       'footer.gather': 'Se Rassembler',
       'footer.rights': 'Truth Unveiled Ministries. Tous droits réservés.',
@@ -4131,7 +4117,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'wa.noteGeneral': 'Restez en contact avec le ministère :',
       'pmodal.successMsg': 'Merci, {first} {last} ! Nous sommes heureux que vous nous rejoigniez.',
       'rsvp.title': 'Confirmation : Conférence Prophétique en Présentiel',
-      'rsvp.text': 'Faites-nous savoir que vous venez. La conférence se tiendra à Camp Elim Africa, North Legon.',
+      'rsvp.text': 'Faites-nous savoir que vous venez. Lieu à annoncer.',
       'rsvp.surname': 'Nom de famille',
       'rsvp.phone': 'Numéro de téléphone (WhatsApp)',
       'rsvp.childrenLegend': 'Viendrez-vous avec des enfants ?',
@@ -4629,10 +4615,10 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
         fillPath.style.strokeDashoffset = RSVP_GAUGE_ARC_LENGTH * (1 - pct);
       }
     }
-    // Registration closes end of day Sunday, October 25, 2026 — i.e. anything from
-    // Oct 26 00:00 UTC onward shows "Registration Closed". EDITABLE: change this constant
+    // Registration closes end of day Sunday, January 31, 2027 — i.e. anything from
+    // Feb 1 00:00 UTC onward shows "Registration Closed". EDITABLE: change this constant
     // if the close date ever moves.
-    var RSVP_CLOSE_MS = Date.UTC(2026, 9, 26, 0, 0, 0);
+    var RSVP_CLOSE_MS = Date.UTC(2027, 1, 1, 0, 0, 0);
     function updateRsvpStatus(){
       var badge = document.getElementById('rsvp-status-badge');
       var note = document.getElementById('rsvp-status-note');
@@ -6716,9 +6702,9 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
   // Conference countdown: whole days left until the event, counted by GMT calendar date (the same clock
   // the rest of the site uses), so it ticks down once a day at midnight GMT. Shows "Today is the day!"
   // on the day and hides itself afterwards.
-  // EDITABLE: EVENT_DATE_UTC is the conference date (month is 0-based: 9 = October).
+  // EDITABLE: EVENT_DATE_UTC is the conference date (month is 0-based: 1 = February).
   (function(){
-    var EVENT_DATE_UTC = Date.UTC(2026, 9, 31);
+    var EVENT_DATE_UTC = Date.UTC(2027, 1, 6);
     var DAY_MS = 86400000;
     var box = document.getElementById('event-countdown');
     var numEl = document.getElementById('event-countdown-number');
