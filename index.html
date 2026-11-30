@@ -2370,7 +2370,19 @@
     .helper-widget{ right:14px; bottom:14px; }
     .helper-panel{ width:calc(100vw - 28px); }
   }
+
+  /* Registration on/off switch — see REGISTRATION_OPEN just below. While it's off, the
+     "Registration Open" badge, the RSVP button and the day countdown are hidden. */
+  .reg-paused #rsvp-status,
+  .reg-paused #open-rsvp-modal,
+  .reg-paused #event-countdown{ display:none !important; }
 </style>
+<script>
+  // EDITABLE: set to true when you're ready to take registrations for the next event.
+  // That brings back the "Registration Open" badge, the RSVP button and the day countdown.
+  var REGISTRATION_OPEN = false;
+  if(!REGISTRATION_OPEN) document.documentElement.classList.add('reg-paused');
+</script>
 </head>
 <body>
 
