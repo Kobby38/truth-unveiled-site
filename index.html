@@ -2371,15 +2371,16 @@
     .helper-panel{ width:calc(100vw - 28px); }
   }
 
-  /* Registration on/off switch — see REGISTRATION_OPEN just below. While it's off, the
-     "Registration Open" badge, the RSVP button and the day countdown are hidden. */
-  .reg-paused #rsvp-status,
+  /* Registration on/off switch — see REGISTRATION_OPEN just below. While it's off, the whole
+     registration dashboard (badge + counters), the RSVP button and the day countdown are hidden. */
+  .reg-paused #rsvp-dashboard,
   .reg-paused #open-rsvp-modal,
   .reg-paused #event-countdown{ display:none !important; }
 </style>
 <script>
   // EDITABLE: set to true when you're ready to take registrations for the next event.
-  // That brings back the "Registration Open" badge, the RSVP button and the day countdown.
+  // That brings back the registration dashboard (badge + counters), the RSVP button and the day
+  // countdown, and lets the RSVP form be opened and submitted again.
   var REGISTRATION_OPEN = false;
   if(!REGISTRATION_OPEN) document.documentElement.classList.add('reg-paused');
 </script>
@@ -4491,6 +4492,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       var lastFocused = null;
 
       function openModal(){
+        if(!REGISTRATION_OPEN) return;
         lastFocused = document.activeElement;
         form.reset();
         childrenCountField.classList.add('hide');
@@ -4549,6 +4551,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
 
       form.addEventListener('submit', function(e){
         e.preventDefault();
+        if(!REGISTRATION_OPEN) return;
         if(!form.checkValidity()){
           form.reportValidity();
           return;
