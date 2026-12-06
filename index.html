@@ -3193,23 +3193,23 @@
         <h3 class="booking-day-title"><span data-i18n="booking.wednesdayWord">Wednesday</span> <span class="booking-date" id="booking-date-wednesday"></span></h3>
         <p class="booking-day-sub" data-i18n="booking.5slots">5 slots</p>
         <div class="slot-grid" data-day="Wednesday">
-          <button type="button" class="slot-btn full" data-slot-id="wed-1300" disabled aria-disabled="true" data-slot-day="Wednesday" data-slot-time="1:00 PM GMT">
+          <button type="button" class="slot-btn" data-slot-id="wed-1300" data-slot-day="Wednesday" data-slot-time="1:00 PM GMT">
             <span class="slot-time">1:00 PM GMT</span>
             <span class="slot-local"></span>
           </button>
-          <button type="button" class="slot-btn full" data-slot-id="wed-1330" disabled aria-disabled="true" data-slot-day="Wednesday" data-slot-time="1:30 PM GMT">
+          <button type="button" class="slot-btn" data-slot-id="wed-1330" data-slot-day="Wednesday" data-slot-time="1:30 PM GMT">
             <span class="slot-time">1:30 PM GMT</span>
             <span class="slot-local"></span>
           </button>
-          <button type="button" class="slot-btn full" data-slot-id="wed-1400" disabled aria-disabled="true" data-slot-day="Wednesday" data-slot-time="2:00 PM GMT">
+          <button type="button" class="slot-btn" data-slot-id="wed-1400" data-slot-day="Wednesday" data-slot-time="2:00 PM GMT">
             <span class="slot-time">2:00 PM GMT</span>
             <span class="slot-local"></span>
           </button>
-          <button type="button" class="slot-btn full" data-slot-id="wed-1430" disabled aria-disabled="true" data-slot-day="Wednesday" data-slot-time="2:30 PM GMT">
+          <button type="button" class="slot-btn" data-slot-id="wed-1430" data-slot-day="Wednesday" data-slot-time="2:30 PM GMT">
             <span class="slot-time">2:30 PM GMT</span>
             <span class="slot-local"></span>
           </button>
-          <button type="button" class="slot-btn full" data-slot-id="wed-1500" disabled aria-disabled="true" data-slot-day="Wednesday" data-slot-time="3:00 PM GMT">
+          <button type="button" class="slot-btn" data-slot-id="wed-1500" data-slot-day="Wednesday" data-slot-time="3:00 PM GMT">
             <span class="slot-time">3:00 PM GMT</span>
             <span class="slot-local"></span>
           </button>
@@ -4968,8 +4968,16 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
         }
         var monEl = document.getElementById('booking-date-monday');
         var wedEl = document.getElementById('booking-date-wednesday');
-        if(monEl) monEl.textContent = '· ' + dateOffsetFromThursday(4); // Thursday + 4 days = this period's Monday
-        if(wedEl) wedEl.textContent = '· ' + dateOffsetFromThursday(6); // Thursday + 6 days = this period's Wednesday
+        function nextWeekday(target){
+          var n = new Date();
+          var d = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate()));
+          d.setUTCDate(d.getUTCDate() + ((target - d.getUTCDay() + 7) % 7));
+          return MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate() + ', ' + d.getUTCFullYear();
+        }
+        if(monEl) monEl.textContent = '· ' + nextWeekday(1);
+        // Monday and Wednesday each show their next upcoming date (today counts), matching the date
+        // used for the Google Calendar link after booking.
+        if(wedEl) wedEl.textContent = '· ' + nextWeekday(3);
       })();
 
       // Shows each visitor's own local-time equivalent under the GMT slot time (e.g. someone
