@@ -288,6 +288,10 @@
   }
   .main-nav a:hover::after,
   .main-nav a:focus-visible::after{ transform:scaleX(1); }
+  /* Keep each menu item and the brand name on one line; tighten spacing as the screen narrows. */
+  .main-nav a, .brand-word{ white-space:nowrap; }
+  @media (max-width:1320px){ .main-nav{ gap:18px; } }
+  @media (max-width:1250px){ .main-nav{ gap:12px; } .main-nav a{ font-size:0.86rem; } }
 
   .header-actions{ display:flex; align-items:center; gap:14px; }
 
@@ -323,7 +327,7 @@
   }
   .nav-toggle svg{ width:22px; height:22px; display:block; }
 
-  @media (max-width:860px){
+  @media (max-width:1140px){
     .main-nav{
       position:fixed;
       inset:70px 0 0 0;
@@ -2404,7 +2408,7 @@
       <a href="#prayer-room" data-i18n="nav.prayerRoom">Prayer Room</a>
       <a href="#events" data-i18n="nav.events">Events</a>
       <a href="#prayer-requests" data-i18n="nav.prayerRequests">Prayer Requests</a>
-      <a href="#booking" data-i18n="nav.prayerSession">O3</a>
+      <a href="#booking" data-i18n="nav.prayerSession">O3 Session</a>
       <a href="#testimonies" data-i18n="nav.testimonies">Testimonies</a>
       <a href="#socials" data-i18n="nav.socials">Socials</a>
       <a href="#connect" data-i18n="nav.connect">Connect</a>
@@ -3418,7 +3422,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
             <li><a href="#connect" data-i18n="nav.connect">Connect</a></li>
             <li><a href="#give" class="open-give" data-i18n="nav.give">Give</a></li>
             <li><a href="#prayer-requests" data-i18n="nav.prayerRequests">Prayer Requests</a></li>
-            <li><a href="#booking" data-i18n="nav.prayerSession">O3</a></li>
+            <li><a href="#booking" data-i18n="nav.prayerSession">O3 Session</a></li>
             <li><a href="#testimonies" data-i18n="nav.testimonies">Testimonies</a></li>
           </ul>
         </div>
@@ -3726,7 +3730,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'nav.prayerRoom': 'Prayer Room',
       'nav.events': 'Events',
       'nav.prayerRequests': 'Prayer Requests',
-      'nav.prayerSession': 'O3',
+      'nav.prayerSession': 'O3 Session',
       'nav.testimonies': 'Testimonies',
       'nav.socials': 'Socials',
       'nav.connect': 'Connect',
@@ -3979,7 +3983,7 @@ I also experienced God&rsquo;s intervention when I suddenly became weak with sev
       'nav.prayerRoom': 'Salle de Prière',
       'nav.events': 'Événements',
       'nav.prayerRequests': 'Demandes de Prière',
-      'nav.prayerSession': 'O3',
+      'nav.prayerSession': 'Séance O3',
       'nav.testimonies': 'Témoignages',
       'nav.socials': 'Réseaux Sociaux',
       'nav.connect': 'Contact',
